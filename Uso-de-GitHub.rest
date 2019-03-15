@@ -1,0 +1,33 @@
+Uso de GitHub
+=============
+
+Configuración
+-------------
+
+1. Hacer fork del repositorio PLN-2019 en el usuario de uno (por ejemplo `francolq`).
+2. Clonar el repositorio de uno en la computadora local. Ejemplo::
+
+    $ git clone git@github.com:francolq/PLN-2019
+    $ cd PLN-2019
+
+3. Vincular la copia local del repositorio con el repositorio de PLN::
+
+    $ git remote add upstream git@github.com:PLN-FaMAF/PLN-2019.git
+
+La copia local queda ligada a ambos repositorios::
+
+    $ git remote -v
+    origin	git@github.com:francolq/PLN-2019.git (fetch)
+    origin	git@github.com:francolq/PLN-2019.git (push)
+    upstream	git@github.com:PLN-FaMAF/PLN-2019.git (fetch)
+    upstream	git@github.com:PLN-FaMAF/PLN-2019.git (push)
+
+
+Actualizar 
+----------
+
+https://help.github.com/en/articles/syncing-a-fork ::
+
+    $ git fetch upstream
+    $ git checkout master
+    $ git merge upstream/master
